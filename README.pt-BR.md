@@ -1,4 +1,4 @@
-[English](README.md) · **Português (Brasil)**
+[English](README.md) · **Português (Brasil)** · [Español](README.es.md)
 
 # page-to-ai-markdown
 
@@ -22,6 +22,8 @@ buscada com uma única requisição GET e processada localmente.
 - [Perguntas frequentes](#perguntas-frequentes)
 - [Limitações](#limitações)
 - [Método e origem](#método-e-origem)
+- [Saiba mais](#saiba-mais)
+- [Repositórios relacionados](#repositórios-relacionados)
 - [Como contribuir](#como-contribuir)
 - [Autor](#autor)
 - [Licença](#licença)
@@ -135,6 +137,23 @@ Generalização de um script de consulta usado internamente em
 [lucasferrazseo.com](https://lucasferrazseo.com) para poupar tokens ao ler
 páginas em sessões de IA. Aqui, sem nenhuma regra específica de site: os
 padrões de ruído removidos são genéricos de interface web.
+
+## Saiba mais
+
+Estas páginas explicam o assunto com mais profundidade.
+
+- [Markdown para agentes de IA sem quebrar cache e SEO](https://lucasferraz.com/blog/markdown-para-agentes-de-ia/) (artigo no lucasferraz.com): como servir e testar a versão em markdown de uma página para agentes de IA sem quebrar cache e SEO.
+- [JavaScript e crawlers de IA e o HTML que cada robô lê](https://lucasferraz.com/blog/javascript-e-crawlers-de-ia/) (artigo no lucasferraz.com): quais crawlers de IA executam JavaScript e como testar no servidor o que cada um lê.
+
+## Repositórios relacionados
+
+Outros repositórios de código aberto do mesmo autor:
+
+- [ai-bots-list](https://github.com/LucasFerrazSEO/ai-bots-list): Lista versionada de crawlers de IA (busca e treinamento) com verificador de robots.txt.
+- [llms-txt-lint](https://github.com/LucasFerrazSEO/llms-txt-lint): CLI que valida a estrutura de um arquivo llms.txt.
+- [ai-readiness-check](https://github.com/LucasFerrazSEO/ai-readiness-check): CLI que pontua a prontidão técnica de um site para a busca com IA (llms.txt, bots de IA no robots.txt, schema de entidade).
+- [ai-crawler-log-parser](https://github.com/LucasFerrazSEO/ai-crawler-log-parser): CLI que classifica os acessos do log do servidor por bot de IA conhecido (GPTBot, ClaudeBot, PerplexityBot e outros).
+- [chunk-boundary-lint](https://github.com/LucasFerrazSEO/chunk-boundary-lint): CLI que confere se o primeiro parágrafo de cada seção se sustenta sozinho quando uma IA o extrai.
 
 ## Como contribuir
 
