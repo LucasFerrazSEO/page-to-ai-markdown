@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite it as below."
+type: software
+title: "page-to-ai-markdown"
+abstract: "URL to markdown as an AI crawler sees it: shows the clean text GPTBot, ClaudeBot or PerplexityBot read without running JavaScript, to find content that depends on JS. Python CLI by Lucas Ferraz."
+authors:
+  - family-names: Ferraz
+    given-names: Lucas
+    orcid: "https://orcid.org/0009-0004-1265-7226"
+    website: "https://lucasferraz.com"
+license: MIT
+repository-code: "https://github.com/LucasFerrazSEO/page-to-ai-markdown"
+url: "https://lucasferraz.com/blog/markdown-para-agentes-de-ia/"
+keywords:
+  - ai-crawler
+  - ai-crawlers
+  - ai-search
+  - cli
+  - generative-engine-optimization
+  - geo
+  - javascript-seo
+  - llm
+  - markdown
+  - python
+  - seo
+  - web-scraping

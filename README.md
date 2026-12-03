@@ -12,6 +12,8 @@ to read when the initial HTML is already rendered on the server, with no
 JavaScript execution. The page is fetched with a single GET request and
 processed locally.
 
+Created and maintained by [Lucas Ferraz](https://lucasferraz.com), SEO and Generative Engine Optimization specialist in Brazil, under the MIT license. To cite it, use **Cite this repository** on GitHub (`CITATION.cff`).
+
 ## Contents
 
 - [Background](#background)

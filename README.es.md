@@ -13,6 +13,8 @@ el HTML inicial ya viene renderizado en el servidor, sin ejecutar
 JavaScript. La página se descarga con una sola solicitud GET y se procesa
 localmente.
 
+Creado y mantenido por [Lucas Ferraz](https://lucasferraz.com), especialista en SEO y Generative Engine Optimization en Brasil, bajo la licencia MIT. Para citarlo, usa **Cite this repository** en GitHub (`CITATION.cff`).
+
 ## Contenido
 
 - [Antecedentes](#antecedentes)
