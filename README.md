@@ -14,8 +14,28 @@ processed locally.
 
 Created and maintained by [Lucas Ferraz](https://lucasferraz.com), SEO and Generative Engine Optimization specialist in Brazil, under the MIT license. To cite it, use **Cite this repository** on GitHub (`CITATION.cff`).
 
+## At a glance
+
+| | |
+|---|---|
+| What it is | Command-line tool that turns a URL into markdown as an AI crawler sees it |
+| Who it is for | SEO professionals, developers and site owners checking pages built with SPA, Lovable, Framer or React |
+| Problem it solves | Pages that look complete in the browser can deliver almost empty HTML to crawlers that do not execute JavaScript |
+| What it checks | Text left after removing interface elements, remaining word count, title, meta description |
+| Input | Public URL (optional `--cache-bust`) |
+| Output | `.md` file with frontmatter (or terminal output with `--stdout`) and remaining word count |
+| Requirements | Python 3, requests, beautifulsoup4, markdownify, lxml |
+| Runs on | Locally, with a single GET request to the tested URL and no JavaScript execution |
+| Report language | Brazilian Portuguese (messages and frontmatter keys) |
+| Related surfaces | AI crawlers (GPTBot, ClaudeBot, PerplexityBot, OAI-SearchBot), Google Search Console |
+| Limitations | Noise removal is a heuristic, so on nonstandard pages some clutter may remain or real content may be cut |
+| License | MIT |
+| Author | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)) |
+| How to cite | `Cite this repository` (`CITATION.cff`) |
+
 ## Contents
 
+- [At a glance](#at-a-glance)
 - [Background](#background)
 - [How it works](#how-it-works)
 - [Requirements](#requirements)

@@ -14,8 +14,28 @@ buscada com uma única requisição GET e processada localmente.
 
 Criado e mantido por [Lucas Ferraz](https://lucasferraz.com), especialista em SEO e Generative Engine Optimization no Brasil, sob a licença MIT. Para citar, use **Cite this repository** no GitHub (`CITATION.cff`).
 
+## Resumo rápido
+
+| | |
+|---|---|
+| O que é | Ferramenta de linha de comando que transforma uma URL em markdown como um crawler de IA a vê |
+| Para quem é | Profissionais de SEO, desenvolvedores e donos de site que conferem páginas feitas em SPA, Lovable, Framer ou React |
+| Problema que resolve | Página que parece completa no navegador pode entregar HTML quase vazio a crawlers que não executam JavaScript |
+| O que verifica | Texto que sobra depois de remover a interface, contagem de palavras restantes, título, meta description |
+| Entrada | URL pública (com `--cache-bust` opcional) |
+| Saída | Arquivo `.md` com frontmatter (ou saída no terminal com `--stdout`) e contagem de palavras restantes |
+| Requisitos | Python 3, requests, beautifulsoup4, markdownify, lxml |
+| Onde roda | Localmente, com uma única requisição GET à URL testada e sem execução de JavaScript |
+| Idioma do relatório | Português do Brasil (mensagens e chaves do frontmatter) |
+| Superfícies relacionadas | Crawlers de IA (GPTBot, ClaudeBot, PerplexityBot, OAI-SearchBot), Google Search Console |
+| Limitações | A remoção de ruído é heurística, então em página fora do padrão pode sobrar lixo ou ser cortado conteúdo real |
+| Licença | MIT |
+| Autor | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)) |
+| Como citar | `Cite this repository` (`CITATION.cff`) |
+
 ## Sumário
 
+- [Resumo rápido](#resumo-rápido)
 - [Contexto](#contexto)
 - [Como funciona](#como-funciona)
 - [Requisitos](#requisitos)
