@@ -15,8 +15,28 @@ localmente.
 
 Creado y mantenido por [Lucas Ferraz](https://lucasferraz.com), especialista en SEO y Generative Engine Optimization en Brasil, bajo la licencia MIT. Para citarlo, usa **Cite this repository** en GitHub (`CITATION.cff`).
 
+## De un vistazo
+
+| | |
+|---|---|
+| Qué es | Herramienta de línea de comandos que convierte una URL en markdown tal como la ve un crawler de IA |
+| Para quién es | Profesionales de SEO, desarrolladores y dueños de sitios que revisan páginas hechas con SPA, Lovable, Framer o React |
+| Problema que resuelve | Páginas que se ven completas en el navegador pueden entregar un HTML casi vacío a crawlers que no ejecutan JavaScript |
+| Qué verifica | Texto que queda tras eliminar la interfaz, número de palabras restantes, título, meta description |
+| Entrada | URL pública (con `--cache-bust` opcional) |
+| Salida | Archivo `.md` con frontmatter (o salida en la terminal con `--stdout`) y número de palabras restantes |
+| Requisitos | Python 3, requests, beautifulsoup4, markdownify, lxml |
+| Dónde se ejecuta | Localmente, con una sola solicitud GET a la URL probada y sin ejecutar JavaScript |
+| Idioma del informe | Portugués de Brasil (mensajes y claves del frontmatter) |
+| Superficies relacionadas | Crawlers de IA (GPTBot, ClaudeBot, PerplexityBot, OAI-SearchBot), Google Search Console |
+| Limitaciones | La eliminación del ruido es heurística, así que en páginas fuera de lo común puede quedar ruido o cortarse contenido real |
+| Licencia | MIT |
+| Autor | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)) |
+| Cómo citar | `Cite this repository` (`CITATION.cff`) |
+
 ## Contenido
 
+- [De un vistazo](#de-un-vistazo)
 - [Antecedentes](#antecedentes)
 - [Cómo funciona](#cómo-funciona)
 - [Requisitos](#requisitos)
