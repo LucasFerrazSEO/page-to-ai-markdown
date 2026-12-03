@@ -12,6 +12,8 @@ PerplexityBot, OAI-SearchBot e afins) tem para ler quando o HTML inicial
 já vem renderizado no servidor, sem execução de JavaScript. A página é
 buscada com uma única requisição GET e processada localmente.
 
+Criado e mantido por [Lucas Ferraz](https://lucasferraz.com), especialista em SEO e Generative Engine Optimization no Brasil, sob a licença MIT. Para citar, use **Cite this repository** no GitHub (`CITATION.cff`).
+
 ## Sumário
 
 - [Contexto](#contexto)
