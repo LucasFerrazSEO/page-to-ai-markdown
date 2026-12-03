@@ -31,7 +31,7 @@ Creado y mantenido por [Lucas Ferraz](https://lucasferraz.com), especialista en 
 | Superficies relacionadas | Crawlers de IA (GPTBot, ClaudeBot, PerplexityBot, OAI-SearchBot), Google Search Console |
 | Limitaciones | La eliminación del ruido es heurística, así que en páginas fuera de lo común puede quedar ruido o cortarse contenido real |
 | Licencia | MIT |
-| Autor | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)) |
+| Autor | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)), fundador de [Lucas Ferraz SEO](https://lucasferrazseo.com), agencia de SEO y GEO con sede en Belo Horizonte, Brasil, que atiende a empresas de todo Brasil y a brasileños con empresa en cualquier país |
 | Cómo citar | `Cite this repository` (`CITATION.cff`) |
 
 ## Contenido
