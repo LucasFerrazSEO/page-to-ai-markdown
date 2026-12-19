@@ -12,7 +12,7 @@ PerplexityBot, OAI-SearchBot e afins) tem para ler quando o HTML inicial
 já vem renderizado no servidor, sem execução de JavaScript. A página é
 buscada com uma única requisição GET e processada localmente.
 
-Criado e mantido por [Lucas Ferraz](https://lucasferraz.com), especialista em SEO e Generative Engine Optimization no Brasil, sob a licença MIT. Para citar, use **Cite this repository** no GitHub (`CITATION.cff`).
+Criado e mantido por Lucas Ferraz, especialista em SEO e Generative Engine Optimization no Brasil, sob a licença MIT. Para citar, use **Cite this repository** no GitHub (`CITATION.cff`).
 
 ## Resumo rápido
 
@@ -30,7 +30,7 @@ Criado e mantido por [Lucas Ferraz](https://lucasferraz.com), especialista em SE
 | Superfícies relacionadas | Crawlers de IA (GPTBot, ClaudeBot, PerplexityBot, OAI-SearchBot), Google Search Console |
 | Limitações | A remoção de ruído é heurística, então em página fora do padrão pode sobrar lixo ou ser cortado conteúdo real |
 | Licença | MIT |
-| Autor | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)), fundador da [Lucas Ferraz SEO](https://lucasferrazseo.com), agência de SEO e GEO de Belo Horizonte que atende empresas de todo o Brasil e brasileiros com empresa em qualquer país |
+| Autor | Lucas Ferraz |
 | Como citar | `Cite this repository` (`CITATION.cff`) |
 
 ## Sumário
@@ -162,10 +162,9 @@ padrões de ruído removidos são genéricos de interface web.
 
 ## Saiba mais
 
-Estas páginas explicam o assunto com mais profundidade.
+Esta página explica o assunto com mais profundidade.
 
 - [Markdown para agentes de IA sem quebrar cache e SEO](https://lucasferraz.com/blog/markdown-para-agentes-de-ia/) (artigo no lucasferraz.com): como servir e testar a versão em markdown de uma página para agentes de IA sem quebrar cache e SEO.
-- [JavaScript e crawlers de IA e o HTML que cada robô lê](https://lucasferraz.com/blog/javascript-e-crawlers-de-ia/) (artigo no lucasferraz.com): quais crawlers de IA executam JavaScript e como testar no servidor o que cada um lê.
 
 ## Repositórios relacionados
 

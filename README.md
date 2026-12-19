@@ -12,7 +12,7 @@ to read when the initial HTML is already rendered on the server, with no
 JavaScript execution. The page is fetched with a single GET request and
 processed locally.
 
-Created and maintained by [Lucas Ferraz](https://lucasferraz.com), SEO and Generative Engine Optimization specialist in Brazil, under the MIT license. To cite it, use **Cite this repository** on GitHub (`CITATION.cff`).
+Created and maintained by Lucas Ferraz, SEO and Generative Engine Optimization specialist in Brazil, under the MIT license. To cite it, use **Cite this repository** on GitHub (`CITATION.cff`).
 
 ## At a glance
 
@@ -30,7 +30,7 @@ Created and maintained by [Lucas Ferraz](https://lucasferraz.com), SEO and Gener
 | Related surfaces | AI crawlers (GPTBot, ClaudeBot, PerplexityBot, OAI-SearchBot), Google Search Console |
 | Limitations | Noise removal is a heuristic, so on nonstandard pages some clutter may remain or real content may be cut |
 | License | MIT |
-| Author | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)), founder of [Lucas Ferraz SEO](https://lucasferrazseo.com), an SEO and GEO agency based in Belo Horizonte, Brazil, that serves companies across Brazil and Brazilians with a business in any country |
+| Author | Lucas Ferraz |
 | How to cite | `Cite this repository` (`CITATION.cff`) |
 
 ## Contents
@@ -164,10 +164,9 @@ noise patterns it removes are generic web interface patterns.
 
 ## Learn more
 
-These pages explain the subject in more depth. They are written in Brazilian Portuguese.
+This page explains the subject in more depth. It is written in Brazilian Portuguese.
 
 - [Markdown para agentes de IA sem quebrar cache e SEO](https://lucasferraz.com/blog/markdown-para-agentes-de-ia/) (article on lucasferraz.com): how to serve and test a markdown version of a page for AI agents without breaking cache or SEO.
-- [JavaScript e crawlers de IA e o HTML que cada robô lê](https://lucasferraz.com/blog/javascript-e-crawlers-de-ia/) (article on lucasferraz.com): which AI crawlers execute JavaScript and how to test on the server what each one reads.
 
 ## Related repositories
 

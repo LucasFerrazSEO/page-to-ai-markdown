@@ -13,7 +13,7 @@ el HTML inicial ya viene renderizado en el servidor, sin ejecutar
 JavaScript. La página se descarga con una sola solicitud GET y se procesa
 localmente.
 
-Creado y mantenido por [Lucas Ferraz](https://lucasferraz.com), especialista en SEO y Generative Engine Optimization en Brasil, bajo la licencia MIT. Para citarlo, usa **Cite this repository** en GitHub (`CITATION.cff`).
+Creado y mantenido por Lucas Ferraz, especialista en SEO y Generative Engine Optimization en Brasil, bajo la licencia MIT. Para citarlo, usa **Cite this repository** en GitHub (`CITATION.cff`).
 
 ## De un vistazo
 
@@ -31,7 +31,7 @@ Creado y mantenido por [Lucas Ferraz](https://lucasferraz.com), especialista en 
 | Superficies relacionadas | Crawlers de IA (GPTBot, ClaudeBot, PerplexityBot, OAI-SearchBot), Google Search Console |
 | Limitaciones | La eliminación del ruido es heurística, así que en páginas fuera de lo común puede quedar ruido o cortarse contenido real |
 | Licencia | MIT |
-| Autor | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)), fundador de [Lucas Ferraz SEO](https://lucasferrazseo.com), agencia de SEO y GEO con sede en Belo Horizonte, Brasil, que atiende a empresas de todo Brasil y a brasileños con empresa en cualquier país |
+| Autor | Lucas Ferraz |
 | Cómo citar | `Cite this repository` (`CITATION.cff`) |
 
 ## Contenido
@@ -167,10 +167,9 @@ patrones de ruido que elimina son patrones genéricos de interfaz web.
 
 ## Más información
 
-Estas páginas explican el tema con más detalle. Están escritas en portugués de Brasil.
+Esta página explica el tema con más detalle. Está escrita en portugués de Brasil.
 
 - [Markdown para agentes de IA sem quebrar cache e SEO](https://lucasferraz.com/blog/markdown-para-agentes-de-ia/) (artículo en lucasferraz.com): cómo servir y probar una versión en markdown de una página para agentes de IA sin romper la caché ni el SEO.
-- [JavaScript e crawlers de IA e o HTML que cada robô lê](https://lucasferraz.com/blog/javascript-e-crawlers-de-ia/) (artículo en lucasferraz.com): qué crawlers de IA ejecutan JavaScript y cómo probar en el servidor lo que lee cada uno.
 
 ## Repositorios relacionados
 
