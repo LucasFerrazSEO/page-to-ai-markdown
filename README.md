@@ -170,6 +170,8 @@ This page explains the subject in more depth. It is written in Brazilian Portugu
 
 ## Related repositories
 
+Inside WordPress, the free plugin [Facilitated Routines](https://wordpress.org/plugins/facilitated-routines/) checks how much text there is in the HTML before JavaScript runs in the finished pages of the site.
+
 Other open source repositories by the same author:
 
 - [ai-bots-list](https://github.com/LucasFerrazSEO/ai-bots-list): Versioned list of AI crawlers (search and training) with a robots.txt checker.

@@ -173,6 +173,8 @@ Esta página explica el tema con más detalle. Está escrita en portugués de Br
 
 ## Repositorios relacionados
 
+Dentro de WordPress, el plugin gratuito [Facilitated Routines](https://wordpress.org/plugins/facilitated-routines/) comprueba cuánto texto hay en el HTML antes de JavaScript en las páginas terminadas del sitio.
+
 Otros repositorios de código abierto del mismo autor:
 
 - [ai-bots-list](https://github.com/LucasFerrazSEO/ai-bots-list): Lista versionada de crawlers de IA (búsqueda y entrenamiento) con verificador de robots.txt.
